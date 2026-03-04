@@ -1,0 +1,73 @@
+.bottomNav {
+  display: none;
+}
+
+@media (max-width: 1060px) {
+  .bottomNav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 55;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.2rem;
+    background: rgba(255, 250, 242, 0.98);
+    border-top: 1px solid var(--border-color);
+    padding: 0.4rem 0.35rem calc(0.4rem + env(safe-area-inset-bottom));
+    backdrop-filter: blur(8px);
+  }
+
+  .item {
+    min-height: 54px;
+    border-radius: 10px;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 0.12rem;
+    color: var(--text-muted);
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .item:hover {
+    background: rgba(139, 26, 26, 0.08);
+  }
+
+  .active {
+    color: var(--brand-maroon);
+    background: rgba(139, 26, 26, 0.12);
+  }
+
+  .iconWrap {
+    position: relative;
+    line-height: 1;
+  }
+
+  .icon {
+    font-size: 1.06rem;
+  }
+
+  .label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .badge {
+    position: absolute;
+    top: -7px;
+    right: -10px;
+    min-width: 1.02rem;
+    height: 1.02rem;
+    border-radius: 999px;
+    background: var(--brand-maroon);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.2rem;
+  }
+}

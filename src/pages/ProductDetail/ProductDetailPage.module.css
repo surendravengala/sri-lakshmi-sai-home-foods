@@ -1,0 +1,89 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.image {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-soft);
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}
+
+.info {
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.category {
+  color: var(--brand-saffron);
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.description {
+  margin: 0.8rem 0;
+  color: var(--text-muted);
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+}
+
+.priceCurrent {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--brand-maroon);
+}
+
+.priceOriginal {
+  margin: 0;
+  font-size: 1rem;
+  color: #888;
+  text-decoration: line-through;
+}
+
+.weight {
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+}
+
+.cartAction {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.favoriteBtn,
+.favoriteActive {
+  min-height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: #fff;
+  padding: 0 0.9rem;
+  font-weight: 600;
+}
+
+.favoriteActive {
+  border-color: var(--brand-maroon);
+  color: var(--brand-maroon);
+  background: rgba(139, 26, 26, 0.08);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

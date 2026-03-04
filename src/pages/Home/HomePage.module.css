@@ -1,0 +1,84 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at top right,
+    #ffd08a 0,
+    #fff6ea 42%,
+    #fff 100%
+  );
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      45deg,
+      rgba(139, 26, 26, 0.04) 25%,
+      transparent 25%,
+      transparent 50%,
+      rgba(139, 26, 26, 0.04) 50%,
+      rgba(139, 26, 26, 0.04) 75%,
+      transparent 75%,
+      transparent
+    );
+  background-size: 42px 42px;
+  pointer-events: none;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  padding: 4.5rem 0 3.5rem;
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--brand-saffron);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.lead {
+  margin: 1rem 0 1.5rem;
+  max-width: 56ch;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.heroCard {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  box-shadow: var(--shadow-soft);
+  padding: 1.25rem;
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.heroCard img {
+  width: 92px;
+  height: 92px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: #f4e3c6;
+}
+
+@media (max-width: 980px) {
+  .heroInner {
+    grid-template-columns: 1fr;
+  }
+}
